@@ -44,7 +44,7 @@ Quote acceptance and proof approval use the same pattern:
 | One document and one revision for the whole business | Any two people editing anything block each other | A revision per object ([ADR 0031](../../engineering/decisions/0031-concurrency.md)) |
 | Polling and a "reload" pause | Interrupts work, and is slow to show changes | Live updates ([ADR 0032](../../engineering/decisions/0032-events-webhooks-live-updates.md)) |
 | Mailbox, website and folder sync running in a staff member's browser | Stops when nobody has the page open | Background jobs ([ADR 0034](../../engineering/decisions/0034-background-work.md)) |
-| Numbers worked out by the browser (highest number plus one) | Two people can get the same number | Numbers from the database |
+| Numbers worked out by the browser (highest number plus one) | Two people can get the same number | Not yet decided: document numbers are decision [#63](https://github.com/signboard-works/signboard/issues/63) |
 | Money as floating-point numbers, tax on the subtotal | Rounding errors; cents that don't add up | `Money` and tax per line ([ADR 0036](../../engineering/decisions/0036-money-tax-and-time.md)) |
 | Each product type written as its own code | A new product means new code | Configurable pricing templates ([ADR 0006](../../engineering/decisions/0006-configuration-over-customisation.md)) |
 | Statuses as free text; "assigned to" and "who did it" as free text | No state machine, no accountability | Users and memberships; the audit trail ([ADR 0019](../../engineering/decisions/0019-audit-trail.md)) |
@@ -57,4 +57,4 @@ Quote acceptance and proof approval use the same pattern:
 
 ## Raised by this page
 
-Nothing new: everything here is already covered by an ADR, or will be decided in the pricing engine design.
+Nothing new. Everything here is covered by an ADR, will be decided in the pricing engine design, or is decision [#63](https://github.com/signboard-works/signboard/issues/63) (document numbers).

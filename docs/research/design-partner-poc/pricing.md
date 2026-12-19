@@ -54,7 +54,8 @@ film      = area × qty × faces × film rate
 laminate  = area × qty × faces × laminate rate
 adhesive  = area × qty × adhesive rate
 pre-press = pre-press hours × setup labour rate     (once per line)
-labour    = area × qty × labour hours per m² × complexity  (× 1.5 if double-sided)
+labour    = area × qty × labour hours per m² × complexity × production labour rate
+            (hours × 1.5 if double-sided)
 printing  = area × qty × faces × print rate + print setup fee
 cutting   = time-based machine price, or area × qty × cutting rate + cutting setup fee
 line      = the sum, raised to the product's minimum line charge if below it

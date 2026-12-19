@@ -35,11 +35,11 @@ There is no Sent, Declined, Lost or Expired status.
 
 - Each line opens in its own editor, with the price shown as it changes and saved automatically.
 - Lines can be added from the product list, copied, removed (after a confirmation) and reordered by dragging or with the arrow, Home and End keys. Movement respects the reduced-motion setting.
-- A line can't be sent or converted until it is complete:
-    - design time of at least 30 minutes;
-    - installation hours on every line that needs installation;
-    - cutting time for CNC and laser;
-    - the laser-safe confirmation.
+- A line can't be sent or converted until it is complete. What "complete" means depends on the kind of line (see [Pricing](pricing.md#line-types)):
+    - a design line needs at least 30 minutes of design time;
+    - a line that needs installation needs installation hours;
+    - a line cut on the CNC or laser needs cutting time;
+    - a laser line needs the laser-safe confirmation.
 
 ## The quote document
 
