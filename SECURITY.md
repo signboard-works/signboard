@@ -34,4 +34,4 @@ Security fixes are made in the latest release only. Self-hosted installations ge
 
 When testing the hosted service at `signboard.works`, please only use accounts you created yourself, never access or change another business's data, and do not run load or denial-of-service tests. Testing a self-hosted copy of your own is always welcome.
 
-How Signboard approaches security is described in [ADR 0039](https://docs.signboard.works/engineering/decisions/0039-security-baseline/).
+How Signboard approaches security is described in [ADR 0039](https://docs.signboard.works/project/engineering/decisions/0039-security-baseline/).

@@ -33,4 +33,4 @@ zensical serve
 
 ## Licence
 
-[Apache License 2.0](LICENSE). See [ADR 0003](docs/engineering/decisions/0003-licence.md) for the reasoning.
+[Apache License 2.0](LICENSE). See [ADR 0003](docs/project/engineering/decisions/0003-licence.md) for the reasoning.
