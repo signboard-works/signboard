@@ -71,4 +71,16 @@ Trade terms and Signboard's own vocabulary. If a word appears in a PRD or design
 | **Illuminated sign** | A sign with internal or external lighting (LED modules, lightboxes). |
 | **Pylon sign** | A tall, freestanding sign, often at a property entrance or roadside. |
 | **Roundel** | A circular sign or logo panel. |
+| **Enquiry** | A request for work from a customer or prospect, before it is quoted: what they asked for, how they got in touch, and when to follow up. |
+| **Variation** | A change to work after the customer has approved it, such as a changed or added line on a sales order. |
+| **Pre-press** | Preparing files and setting up for production before printing or cutting. |
+| **Operator attendance** | The share of a machine's running time that needs an operator present, used to cost machine time. A laser needs someone present all the time. |
+| **Job complexity** | A multiplier on labour and machine time for work that is harder than usual. Internal, never shown to the customer. |
+| **Call-out fee** | The minimum charge for a visit to a site, usually including the first hour there. |
+| **Access equipment** | Hired equipment for working at height, such as a scissor lift, charged per day. |
+| **Panel mount** | Applying a printed or cut graphic to a rigid panel. |
+| **Polymeric vinyl** | A mid-grade vinyl film, often printed on a queue of its own. |
+| **Reproof** | A new proof, needed because something changed after the last one was sent. |
+| **Site survey** | A visit to measure and photograph where the work will go, before quoting or making. In Signboard's model, a site visit. |
+| **Elevation** | One face of a building, as photographed or drawn for signage. |
 | **Install** | Fitting a finished sign or wrap on site, often with travel, access equipment and permits. In Signboard's model, a site visit. |

@@ -112,8 +112,24 @@ nav = [
   { "API reference" = [
     "api/index.md",
   ] },
+  { "Research" = [
+    "research/index.md",
+    { "Design partner proof of concept" = [
+      "research/design-partner-poc/index.md",
+      { "Enquiries" = "research/design-partner-poc/enquiries.md" },
+      { "Pricing" = "research/design-partner-poc/pricing.md" },
+      { "Quotes" = "research/design-partner-poc/quotes.md" },
+      { "Sales orders" = "research/design-partner-poc/sales-orders.md" },
+      { "Jobs and kanban" = "research/design-partner-poc/jobs-and-kanban.md" },
+      { "Proofs" = "research/design-partner-poc/proofs.md" },
+      { "Site surveys" = "research/design-partner-poc/site-surveys.md" },
+      { "Job folders" = "research/design-partner-poc/job-folders.md" },
+      { "Platform" = "research/design-partner-poc/platform.md" },
+    ] },
+  ] },
   { "Journal" = [
     "journal/index.md",
+    { "2026-12-19" = "journal/2026-12-19.md" },
     { "2026-10-12" = "journal/2026-10-12.md" },
     { "2026-10-11" = "journal/2026-10-11.md" },
     { "2026-10-10" = "journal/2026-10-10.md" },
