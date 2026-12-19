@@ -2,6 +2,8 @@
 
 Open-source job management for sign and print shops. Quotes, sales orders, production kanban and invoicing in one app: hosted, or run it yourself.
 
+Signboard takes over as much of the routine work of running a made-to-order business as it can: it never asks for the same thing twice, drafts what can be drafted, and remembers what people would otherwise have to. People stay in charge of anything that matters.
+
 **Website:** [signboard.works](https://signboard.works)
 
 > **Status:** Pre-alpha. The project is in its documentation phase: requirements and technical design are being written before any code. See [the docs](docs/index.md).

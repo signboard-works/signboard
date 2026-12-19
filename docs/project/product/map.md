@@ -6,7 +6,9 @@
 | **Owner** | Stuart Meeks |
 | **Last updated** | 2026-12-19 |
 
-Signboard's job is to let a business **capture information once, and have it flow everywhere it is needed**: from the first enquiry to the paid invoice, with nothing retyped and no switching between tools. This page shows the problem that comes from, the workflow Signboard covers, who does each step, and the product areas that follow from it. Each area's requirements are on its own page.
+Signboard takes over as much of the routine work of running a made-to-order business as it can. It never asks for the same thing twice, drafts what can be drafted, and remembers what people would otherwise have to. People stay in charge of anything that matters. ([vision](../vision.md))
+
+The first and biggest part of that is to **capture information once, and have it flow everywhere it is needed**: from the first enquiry to the paid invoice, with nothing retyped and no switching between tools. This page shows the problem that comes from, the workflow Signboard covers, who does each step, and the product areas that follow from it. Each area's requirements are on its own page.
 
 ## The problem: everything is carried by hand
 
@@ -35,7 +37,7 @@ The shop's other problems, from what the owner has told us:
 
 ## The test for every feature
 
-**Does it remove a step, a retype or a switch between tools for the people doing the work?** A feature that doesn't comes after the ones that do. New ideas are welcome, but they never displace the core: they are labelled and wait their turn (see [Where Signboard goes further](#where-signboard-goes-further)).
+**Does it take routine work off the people doing the job?** In the mission's terms: does it stop Signboard asking for something twice, draft something for them, or remember something they would otherwise have to? A feature that doesn't comes after the ones that do. New ideas are welcome, but they never displace the core: they are labelled and wait their turn (see [Where Signboard goes further](#where-signboard-goes-further)).
 
 ## Who does the work
 

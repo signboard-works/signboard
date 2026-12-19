@@ -2,6 +2,8 @@
 
 Open-source job management, built for sign and print shops and open to any made-to-order business: quotes, sales orders, jobs, a production kanban, invoices and accounting sync.
 
+In a small business that makes things to order, the people do the skilled work and the software does the rest: the typing up, copying across, checking, chasing and remembering. Signboard takes over as much of that routine work as it can, and people stay in charge of anything that matters.
+
 Signboard is being **documented before it is built**. This site holds the product requirements, technical design and architecture decisions that the code will follow, and a journal of how it is being built.
 
 ## Where to start
