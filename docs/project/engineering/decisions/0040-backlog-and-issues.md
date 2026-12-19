@@ -76,6 +76,6 @@ One project, [**Signboard**](https://github.com/orgs/signboard-works/projects/1)
 ## Consequences
 
 - The journal's "Next" sections give way to the board. Today's outstanding work, such as the ADRs still to write, moves to issues.
-- Each phase starts by creating its issues from the PRD's stories, in the order the maintainer chooses.
+- Issues are created as stories and designs are approved ([ADR 0052](0052-from-research-to-backlog.md#issues)), and the maintainer chooses their order.
 - Contributors can find work through `good first issue` and `help wanted` without asking.
 - If the project outgrows GitHub Projects, issues can be exported or synced to another tool. The specs do not move, because they were never in the tracker.

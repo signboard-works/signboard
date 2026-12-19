@@ -81,7 +81,7 @@ The [foundations page](../architecture/foundations.md) lists each foundation onc
 - its design document;
 - the stories that depend on it.
 
-A story's Depends on names foundations by their entry on that page. Foundations that people use directly, such as signing in, managing members and roles, or viewing the audit trail, are described by stories in the [Platform](../../product/platform.md) PRD. Purely technical foundations, such as the `Money` type or the job queue, are specified by numbered, testable requirements in their design document, and their tests name those requirements the way story tests name stories ([ADR 0012](0012-testing.md)).
+A story's Depends on names foundations by their entry on that page. Foundations that people use directly, such as signing in, managing members and roles, or viewing the audit trail, are described by stories in the [Platform](../../product/platform.md) PRD. Purely technical foundations, such as the `Money` type or the job queue, are specified by numbered, testable requirements in their design document, and their tests name those requirements the way story tests name stories ([ADR 0012](0012-testing.md)). [ADR 0011](0011-documentation-first.md) accepts these requirements in place of stories for such foundations.
 
 ### Issues
 
@@ -116,5 +116,5 @@ This refines [ADR 0040](0040-backlog-and-issues.md), which said issues are creat
 - A [foundations page](../architecture/foundations.md) is added, starting with every foundation Not designed.
 - The board gains the Stage field and the Pipeline view, and existing issues are given a stage.
 - The `contribute` skill gains steps for turning research into stories, and approved designs into issues.
-- [ADR 0040](0040-backlog-and-issues.md) now refers here for when issues are created and for the Stage field. [ADR 0041](0041-coding-with-ai.md) now says approval pull requests always wait for the maintainer.
+- [ADR 0011](0011-documentation-first.md) accepts numbered design requirements in place of stories for technical foundations. [ADR 0040](0040-backlog-and-issues.md) now refers here for when issues are created and for the Stage field. [ADR 0041](0041-coding-with-ai.md) now says approval pull requests always wait for the maintainer.
 - Keeping blocked-by links in step with Depends on is manual. If they drift, a CI check that compares the two is the follow-up.

@@ -35,7 +35,7 @@ Guide one change through Signboard's process, from picking up an issue to a merg
 
 ### 3. Check the docs come first
 
-- **Code** needs an approved PRD story and design doc ([ADR 0011](../../../docs/project/engineering/decisions/0011-documentation-first.md)). If either is missing or still a draft, stop and say so. Offer to write or update the document instead.
+- **Code** needs an approved PRD story and design doc ([ADR 0011](../../../docs/project/engineering/decisions/0011-documentation-first.md)); a technical foundation needs an approved design doc with numbered requirements instead. If what it needs is missing or still a draft, stop and say so. Offer to write or update the document instead.
 - **Ambiguity** in a story is a question for the maintainer or the design partner shop ([open questions](../../../docs/project/product/open-questions.md)), never something to decide silently in code.
 - If the change proves a document wrong, fix the document in the same pull request.
 

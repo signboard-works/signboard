@@ -23,6 +23,8 @@ Every implementation pull request links the stories and design doc it implements
 
 Bug fixes need an issue that describes the problem, its cause and the intended fix, rather than a full design doc, unless the fix changes designed behaviour.
 
+A **technical foundation** that no user sees directly, such as the `Money` type or the job queue, has no PRD stories. In their place, its approved design doc lists numbered, testable requirements, and its implementation pull requests link those requirements as other pull requests link stories ([ADR 0052](0052-from-research-to-backlog.md#foundations)). Everything else about this record applies to it unchanged.
+
 ## Options considered
 
 1. **Documentation before implementation, always**: slower to start; far less rework, and the docs stay a reliable source of context for people and AI alike. **Chosen.**

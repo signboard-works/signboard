@@ -10,7 +10,7 @@ Signboard is open-source, multi-tenant job management for sign and print shops: 
 
 ## Principles (see the ADRs)
 
-- **Documentation first** (ADR 0011): no code without an approved PRD story and design doc. If the code proves a doc wrong, fix the doc in the same PR.
+- **Documentation first** (ADR 0011): no code without an approved PRD story and design doc (a technical foundation with no user-facing stories needs an approved design doc with numbered requirements instead, ADR 0052). If the code proves a doc wrong, fix the doc in the same PR.
 - **API first** (ADR 0010): one public API for the web app, customers and integrations. No private endpoints. Users are global (keyed by email) and gain access through memberships of accounts (business, customer, operations; operations implies no other access); each request acts as one membership. Actor-scoped record and field visibility in one central policy layer. OpenAPI contract written in the design doc first. Collection endpoints use RQL via Mpt.Rql with explicit per-property allow-lists; hidden fields can't be selected, filtered or sorted; limit max 1000, total always returned (ADR 0016).
 - **Testing** (ADR 0012): every acceptance criterion has an automated test naming its story ID; every bug fix starts with a failing test; 95% line coverage gate on every code PR; real PostgreSQL via Testcontainers. Use Claude in Chrome for exploratory/smoke checks only when a change is visual or before a release.
 - **Work in the open** (ADR 0013): be honest about bugs and mistakes, except security issues (private until fixed) and personal or shop data (never).

@@ -18,7 +18,7 @@ Foundations that people use directly, such as signing in or managing members and
 | [Persistence conventions](#persistence-conventions) | [ADR 0017](../decisions/0017-object-ids.md), [ADR 0018](../decisions/0018-soft-delete.md), [ADR 0031](../decisions/0031-concurrency.md), [ADR 0050](../decisions/0050-database-migrations.md) | Not designed | [Data model](data-model.md) (Draft) | 0 |
 | [API conventions](#api-conventions) | [ADR 0016](../decisions/0016-rql-queries.md), [ADR 0020](../decisions/0020-url-structure.md), [ADR 0029](../decisions/0029-api-errors-idempotency-versioning.md) | Not designed | None yet | 0 |
 | [Money, tax, time and units](#money-tax-time-and-units) | [ADR 0036](../decisions/0036-money-tax-and-time.md) | Not designed | None yet | 0 |
-| [Audit trail](#audit-trail) | [ADR 0019](../decisions/0019-audit-trail.md) | Not designed | None yet | 0 |
+| [Audit trail](#audit-trail) | [ADR 0019](../decisions/0019-audit-trail.md) (Proposed) | Not designed | None yet | 0 |
 | [Events, outbox and live updates](#events-outbox-and-live-updates) | [ADR 0032](../decisions/0032-events-webhooks-live-updates.md) | Not designed | None yet | 0 |
 | [Background jobs and resilience](#background-jobs-and-resilience) | [ADR 0034](../decisions/0034-background-work.md), [ADR 0035](../decisions/0035-retries-and-resilience.md) | Not designed | None yet | 0 |
 | [Files](#files) | [ADR 0027](../decisions/0027-file-storage.md) | Not designed | None yet | 0 |
@@ -85,9 +85,9 @@ The `Money` type and rounding, tax per line, NodaTime and the clock, and units o
 
 ## Audit trail
 
-Who changed what and when, with a snapshot of each object after the change.
+Who changed what and when. ADR 0019 proposes a snapshot of each object after every change.
 
-- **Decided in:** [ADR 0019](../decisions/0019-audit-trail.md).
+- **Decided in:** [ADR 0019](../decisions/0019-audit-trail.md), still Proposed: its decisions are open until the maintainer accepts it ([#43](https://github.com/signboard-works/signboard/issues/43)).
 - **Status:** Not designed.
 - **Design document:** none yet.
 - **Stories waiting:** none yet.
