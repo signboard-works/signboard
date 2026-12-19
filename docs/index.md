@@ -11,6 +11,7 @@ Signboard is being **documented before it is built**. This site holds the produc
 | **Overview** | This page, the [vision](vision.md) and the [glossary](glossary.md) of Signboard's terms and trade terms | Anyone who wants to know what Signboard is and why |
 | [**Engineering**](engineering/index.md) | Requirements (PRDs), design documents, architecture decisions (ADRs) and how we work | Contributors, and anyone asking "why did we do it this way?" |
 | [**API reference**](api/index.md) | The public API's conventions, then one page per module | Integrators and front-end developers |
+| [**Research**](research/index.md) | What we learn from outside Signboard, starting with the design partner shop's own proof of concept. Evidence, not decisions | Anyone shaping the requirements |
 | [**Journal**](journal/index.md) | A dated record of how Signboard is being built with AI assistance, mistakes included | Anyone curious about the process |
 
 ## Document status

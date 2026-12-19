@@ -53,13 +53,14 @@ Signboard is open-source, multi-tenant job management for sign and print shops: 
 
 ## Where things are
 
-The site has four tabs, each a top-level section of `nav` in `zensical.toml`: Overview, Engineering, API reference and Journal. Keep the left nav short: new pages go inside an existing section, and new ADRs go in the matching theme group.
+The site has five tabs, each a top-level section of `nav` in `zensical.toml`: Overview, Engineering, API reference, Research and Journal. Keep the left nav short: new pages go inside an existing section, and new ADRs go in the matching theme group.
 
 - `docs/index.md`, `docs/vision.md`, `docs/glossary.md`: Overview tab. Add any new trade term used in a doc to the glossary.
 - `docs/engineering/requirements/`: PRDs (user stories with Given/When/Then acceptance criteria) and `open-questions.md` (questions for the design partner shop)
 - `docs/engineering/design/`: technical design documents
 - `docs/engineering/decisions/`: Architecture Decision Records (one decision each, numbered; edit freely during initial design, supersede once code implements them), grouped by theme in the nav
 - `docs/engineering/templates/`: templates for new PRDs, design docs, ADRs and journal entries (not published)
+- `docs/research/`: research, which is evidence and never a spec. `design-partner-poc/` describes the design partner shop's own proof of concept, one page per area, each pinned to the version it describes, with a review log of what changed between versions. Questions it raises for the shop go in `open-questions.md`; choices for Stuart become `decision` issues.
 - `docs/api/`: API reference: shared conventions now, then one page per module generated from the OpenAPI contract
 - `docs/journal/`: build journal
 - `.claude/skills/contribute/`: the `contribute` skill, the step-by-step process for a change (ADR 0041)
