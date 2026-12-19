@@ -4,16 +4,26 @@
 |---|---|
 | **Status** | Draft |
 | **Owner** | Stuart Meeks |
-| **Last updated** | 2026-10-12 |
+| **Last updated** | 2026-12-19 |
+
+## Vision
+
+In a small business that makes things to order, the people do the skilled work and the software does the rest: the typing up, copying across, checking, chasing and remembering.
+
+## Mission
+
+Signboard takes over as much of the routine work of running a made-to-order business as it can. It never asks for the same thing twice, drafts what can be drafted, and remembers what people would otherwise have to. People stay in charge of anything that matters.
 
 ## The problem
 
-Small sign and print shops run their whole business through a handful of documents: a quote, an order, a job ticket and an invoice. The software available to them is either:
+Running a small sign or print shop means a lot of routine work that nobody is paid for: typing up enquiries, copying details from one app into another, checking prices, chasing approvals and remembering what is due. In the design partner shop, a site survey alone takes eight steps across four tools, from the camera to a markup app to a messaging app to the current system, and every measurement is written down twice ([product map](product/map.md#the-problem-everything-is-carried-by-hand)).
+
+The software available doesn't help much. It is either:
 
 - **Generic** job or accounting tools that don't understand how signage is priced or produced, or
 - **Specialist** shop management platforms that are expensive per seat, getting more expensive, cluttered with features a small shop never uses, and outside the shop's control when something breaks (customer emails landing in spam is a common and costly example).
 
-A shop with four people on the floor should not be paying enterprise prices for software it fights with every day.
+The design partner shop's owner showed what is now possible by building a working system of their own with an AI coding tool, which took much of that routine work out of their day ([research](research/design-partner-poc/index.md)). Signboard is built the same way, and passes that on to every business that uses it.
 
 ## What Signboard is
 
