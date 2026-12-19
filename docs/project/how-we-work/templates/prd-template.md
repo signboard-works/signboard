@@ -29,9 +29,15 @@ Which personas from the [vision](../../vision.md#personas) use this, and in what
 
 ## User stories
 
-Each story has a stable ID so it can be referenced from design docs, issues and tests.
+Each story has a stable ID so it can be referenced from design docs, issues and tests: the area's four-letter code and a number, never reused ([product map](../../product/map.md#product-areas)). Stories move from Proposed to Ready for review to Approved ([ADR 0052](../../engineering/decisions/0052-from-research-to-backlog.md)).
 
-### <PREFIX>-001: <Short title>
+### <CODE>-001: <Short title>
+
+| | |
+|---|---|
+| **Status** | Proposed / Ready for review / Approved |
+| **Source** | <research page, open question or person it came from> |
+| **Depends on** | <foundations from the [foundations page](../../engineering/architecture/foundations.md), other story IDs, open questions or decision issues; "None" if nothing blocks it> |
 
 **As a** <persona>, **I want** <capability>, **so that** <outcome>.
 
