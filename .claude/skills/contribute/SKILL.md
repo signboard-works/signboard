@@ -71,11 +71,11 @@ Update today's entry in `docs/project/journal/` ([ADR 0014](../../../docs/projec
 
 - Title in Conventional Commits form, such as `feat(sales): add quote versions` or `docs: add ADR 0042 for search`.
 - The description says what changed and why, links the specs, includes `Fixes #N`, and ends with the attribution lines the session requires. Commits carry the `Co-Authored-By` trailer.
-- Push, then wait for the checks and for CodeRabbit's review. If a check fails, fix the cause; never bypass it.
+- Push, then wait for the checks and for CodeRabbit's review. A pull request over CodeRabbit's file limit gets no CodeRabbit review: ask the maintainer to run `/code-review` with `--comment` on it instead ([ADR 0041](../../../docs/project/engineering/decisions/0041-coding-with-ai.md#review-in-layers)), and say so in the pull request. If a check fails, fix the cause; never bypass it.
 
 ### 9. Respond to review
 
-- Address every comment, including CodeRabbit's: fix it, or explain why not and leave the decision to the maintainer. Reply in the thread; do not resolve other people's threads.
+- Address every comment, including CodeRabbit's and `/code-review`'s: fix it, or explain why not and leave the decision to the maintainer. Reply in the thread; do not resolve other people's threads.
 - Re-run the checks and update the journal if the review changed anything significant.
 
 ### 10. Merge and finish

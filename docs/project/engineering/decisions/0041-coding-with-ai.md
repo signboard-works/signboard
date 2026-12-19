@@ -62,11 +62,12 @@ The approach is deliberately small for a single repository: one entry file every
 | Layer | Who | When |
 |---|---|---|
 | **1. Self-check** | The agent that made the change, following the skill | Every pull request |
-| **2. Automated AI review** | **CodeRabbit**, free for public repositories, configured with instructions per path that point to the relevant ADRs | Every pull request |
+| **2. Automated AI review** | **CodeRabbit**, configured with instructions per path that point to the relevant ADRs; over its limit, Claude Code's `/code-review` | Every pull request |
 | **3. Adversarial review** | A separate agent or session, with no memory of writing the change, asked to break it | Pull requests touching a high-risk area |
 | **4. Maintainer review** | The maintainer reads the change and its tests | Every pull request that changes code, before merge |
 
 - An automated reviewer's comments are advice. Each is fixed or answered; nothing merges with a comment unanswered, so a pull request waits for CodeRabbit's review to finish.
+- **Over CodeRabbit's limit.** CodeRabbit's free tier skips a pull request of more than 100 files (first seen on 2026-12-19). Such a pull request gets Claude Code's `/code-review` instead, run by the maintainer with `--comment` so its findings arrive as comments on the pull request, and the pull request says which review it had. `/code-review` is the same model family that writes the code, so it is a fallback, not a replacement. A paid CodeRabbit plan would remove the limit; the maintainer has chosen not to pay for one yet.
 - Documentation-only pull requests during the documentation phase may be merged by the agent with the maintainer's standing permission ([ADR 0028](0028-branching-ci-and-releases.md#reviews)), because the maintainer has already agreed their content in the conversation that produced them.
 
 ### Adversarial review
@@ -125,4 +126,5 @@ Code is not copied from other projects unless its licence is allowed by [ADR 003
 - Mutation testing is added to the nightly run once there is code in the high-risk areas, and the high-risk path list and labelling come with the first code.
 - The maintainer reads every code pull request, which limits how fast code can merge. That is deliberate.
 - The skill is kept in step with the ADRs: a change to the process changes the ADR and the skill together.
+- Since 2026-12-19, a pull request over CodeRabbit's 100-file limit is reviewed with `/code-review` instead. Large mechanical changes, such as moving the docs, are the usual cause.
 
