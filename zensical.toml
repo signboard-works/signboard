@@ -16,123 +16,125 @@ extra_css = ["assets/extra.css"]
 nav = [
   { "Overview" = [
     "index.md",
-    { "Vision" = "vision.md" },
-    { "Glossary" = "glossary.md" },
+    { "Vision" = "project/vision.md" },
+    { "Glossary" = "project/glossary.md" },
+    { "How we work" = "project/how-we-work/index.md" },
+  ] },
+  { "Research" = [
+    "project/research/index.md",
+    { "Design partner proof of concept" = [
+      "project/research/design-partner-poc/index.md",
+      { "Enquiries" = "project/research/design-partner-poc/enquiries.md" },
+      { "Pricing" = "project/research/design-partner-poc/pricing.md" },
+      { "Quotes" = "project/research/design-partner-poc/quotes.md" },
+      { "Sales orders" = "project/research/design-partner-poc/sales-orders.md" },
+      { "Jobs and kanban" = "project/research/design-partner-poc/jobs-and-kanban.md" },
+      { "Proofs" = "project/research/design-partner-poc/proofs.md" },
+      { "Site surveys" = "project/research/design-partner-poc/site-surveys.md" },
+      { "Job folders" = "project/research/design-partner-poc/job-folders.md" },
+      { "Platform" = "project/research/design-partner-poc/platform.md" },
+    ] },
+  ] },
+  { "Product" = [
+    "project/product/index.md",
+    { "Quotes" = "project/product/quotes.md" },
+    { "Sales orders" = "project/product/sales-orders.md" },
+    { "Jobs and kanban" = "project/product/jobs.md" },
+    { "Invoices" = "project/product/invoices.md" },
+    { "Customer email" = "project/product/customer-email.md" },
+    { "Migration" = "project/product/migration.md" },
+    { "Open questions" = "project/product/open-questions.md" },
   ] },
   { "Engineering" = [
-    "engineering/index.md",
-    { "Requirements" = [
-      "engineering/requirements/index.md",
-      { "Quotes" = "engineering/requirements/prd-quotes.md" },
-      { "Sales orders" = "engineering/requirements/prd-sales-orders.md" },
-      { "Jobs and kanban" = "engineering/requirements/prd-jobs-kanban.md" },
-      { "Invoices" = "engineering/requirements/prd-invoices.md" },
-      { "Customer email" = "engineering/requirements/prd-customer-email.md" },
-      { "Migration" = "engineering/requirements/prd-migration.md" },
-      { "Open questions" = "engineering/requirements/open-questions.md" },
+    "project/engineering/index.md",
+    { "Architecture" = [
+      "project/engineering/architecture/index.md",
+      { "Data model" = "project/engineering/architecture/data-model.md" },
+      { "Front end" = "project/engineering/architecture/front-end.md" },
+      { "Deployment" = "project/engineering/architecture/deployment.md" },
     ] },
     { "Design" = [
-      "engineering/design/index.md",
-      { "Architecture" = "engineering/design/architecture.md" },
-      { "Data model" = "engineering/design/data-model.md" },
-      { "Front end" = "engineering/design/front-end.md" },
-      { "Pricing engine" = "engineering/design/pricing-engine.md" },
-      { "Accounting integration" = "engineering/design/accounting-integration.md" },
-      { "Email delivery" = "engineering/design/email-delivery.md" },
-      { "Deployment" = "engineering/design/deployment.md" },
+      "project/engineering/design/index.md",
+      { "Pricing engine" = "project/engineering/design/pricing-engine.md" },
+      { "Accounting integration" = "project/engineering/design/accounting-integration.md" },
+      { "Email delivery" = "project/engineering/design/email-delivery.md" },
     ] },
     { "Decisions" = [
-      "engineering/decisions/index.md",
+      "project/engineering/decisions/index.md",
       { "Foundations" = [
-        { "0001 Record architecture decisions" = "engineering/decisions/0001-record-architecture-decisions.md" },
-        { "0002 Docs as code" = "engineering/decisions/0002-docs-as-code.md" },
-        { "0003 Licence" = "engineering/decisions/0003-licence.md" },
-        { "0004 Multi-tenant SaaS" = "engineering/decisions/0004-multi-tenant.md" },
-        { "0005 Accounting as a plugin" = "engineering/decisions/0005-accounting-as-plugin.md" },
-        { "0006 Configuration over customisation" = "engineering/decisions/0006-configuration-over-customisation.md" },
-        { "0049 Scope: made-to-order businesses" = "engineering/decisions/0049-scope-made-to-order-businesses.md" },
+        { "0001 Record architecture decisions" = "project/engineering/decisions/0001-record-architecture-decisions.md" },
+        { "0002 Docs as code" = "project/engineering/decisions/0002-docs-as-code.md" },
+        { "0003 Licence" = "project/engineering/decisions/0003-licence.md" },
+        { "0004 Multi-tenant SaaS" = "project/engineering/decisions/0004-multi-tenant.md" },
+        { "0005 Accounting as a plugin" = "project/engineering/decisions/0005-accounting-as-plugin.md" },
+        { "0006 Configuration over customisation" = "project/engineering/decisions/0006-configuration-over-customisation.md" },
+        { "0049 Scope: made-to-order businesses" = "project/engineering/decisions/0049-scope-made-to-order-businesses.md" },
       ] },
       { "Architecture and stack" = [
-        { "0007 Back end: .NET" = "engineering/decisions/0007-backend-dotnet.md" },
-        { "0008 Database: PostgreSQL" = "engineering/decisions/0008-database-postgresql.md" },
-        { "0009 Front end: React" = "engineering/decisions/0009-frontend-react.md" },
-        { "0015 Separate deployments, one origin" = "engineering/decisions/0015-separate-deployments-one-origin.md" },
-        { "0026 Modular monolith" = "engineering/decisions/0026-modular-monolith.md" },
-        { "0030 Hosting: AWS" = "engineering/decisions/0030-hosting-aws.md" },
+        { "0007 Back end: .NET" = "project/engineering/decisions/0007-backend-dotnet.md" },
+        { "0008 Database: PostgreSQL" = "project/engineering/decisions/0008-database-postgresql.md" },
+        { "0009 Front end: React" = "project/engineering/decisions/0009-frontend-react.md" },
+        { "0015 Separate deployments, one origin" = "project/engineering/decisions/0015-separate-deployments-one-origin.md" },
+        { "0026 Modular monolith" = "project/engineering/decisions/0026-modular-monolith.md" },
+        { "0030 Hosting: AWS" = "project/engineering/decisions/0030-hosting-aws.md" },
       ] },
       { "API and data" = [
-        { "0010 API first" = "engineering/decisions/0010-api-first.md" },
-        { "0016 RQL queries" = "engineering/decisions/0016-rql-queries.md" },
-        { "0017 Object IDs" = "engineering/decisions/0017-object-ids.md" },
-        { "0018 Soft deletion" = "engineering/decisions/0018-soft-delete.md" },
-        { "0020 URL structure" = "engineering/decisions/0020-url-structure.md" },
-        { "0029 Errors, idempotency and versioning" = "engineering/decisions/0029-api-errors-idempotency-versioning.md" },
-        { "0031 Concurrency" = "engineering/decisions/0031-concurrency.md" },
-        { "0045 Search" = "engineering/decisions/0045-search.md" },
-        { "0036 Money, tax and time" = "engineering/decisions/0036-money-tax-and-time.md" },
+        { "0010 API first" = "project/engineering/decisions/0010-api-first.md" },
+        { "0016 RQL queries" = "project/engineering/decisions/0016-rql-queries.md" },
+        { "0017 Object IDs" = "project/engineering/decisions/0017-object-ids.md" },
+        { "0018 Soft deletion" = "project/engineering/decisions/0018-soft-delete.md" },
+        { "0020 URL structure" = "project/engineering/decisions/0020-url-structure.md" },
+        { "0029 Errors, idempotency and versioning" = "project/engineering/decisions/0029-api-errors-idempotency-versioning.md" },
+        { "0031 Concurrency" = "project/engineering/decisions/0031-concurrency.md" },
+        { "0045 Search" = "project/engineering/decisions/0045-search.md" },
+        { "0036 Money, tax and time" = "project/engineering/decisions/0036-money-tax-and-time.md" },
       ] },
       { "Security" = [
-        { "0019 Audit trail" = "engineering/decisions/0019-audit-trail.md" },
-        { "0021 Authentication" = "engineering/decisions/0021-authentication.md" },
-        { "0022 Authorisation and roles" = "engineering/decisions/0022-authorisation-and-roles.md" },
-        { "0038 Rate limiting" = "engineering/decisions/0038-rate-limiting.md" },
-        { "0039 Security baseline" = "engineering/decisions/0039-security-baseline.md" },
-        { "0044 Privacy and data residency" = "engineering/decisions/0044-privacy-and-data-residency.md" },
-        { "0051 Data export and leaving" = "engineering/decisions/0051-data-export-and-leaving.md" },
+        { "0019 Audit trail" = "project/engineering/decisions/0019-audit-trail.md" },
+        { "0021 Authentication" = "project/engineering/decisions/0021-authentication.md" },
+        { "0022 Authorisation and roles" = "project/engineering/decisions/0022-authorisation-and-roles.md" },
+        { "0038 Rate limiting" = "project/engineering/decisions/0038-rate-limiting.md" },
+        { "0039 Security baseline" = "project/engineering/decisions/0039-security-baseline.md" },
+        { "0044 Privacy and data residency" = "project/engineering/decisions/0044-privacy-and-data-residency.md" },
+        { "0051 Data export and leaving" = "project/engineering/decisions/0051-data-export-and-leaving.md" },
       ] },
       { "Platform services" = [
-        { "0023 Email sending" = "engineering/decisions/0023-email-sending.md" },
-        { "0024 Product analytics" = "engineering/decisions/0024-product-analytics.md" },
-        { "0025 Observability" = "engineering/decisions/0025-observability.md" },
-        { "0027 File storage" = "engineering/decisions/0027-file-storage.md" },
-        { "0032 Events, webhooks and live updates" = "engineering/decisions/0032-events-webhooks-live-updates.md" },
-        { "0033 Feature flags" = "engineering/decisions/0033-feature-flags.md" },
-        { "0034 Background work" = "engineering/decisions/0034-background-work.md" },
-        { "0035 Retries and resilience" = "engineering/decisions/0035-retries-and-resilience.md" },
-        { "0037 Localisation" = "engineering/decisions/0037-localisation.md" },
-        { "0042 Accessibility" = "engineering/decisions/0042-accessibility.md" },
-        { "0043 Backups and recovery" = "engineering/decisions/0043-backups-and-recovery.md" },
-        { "0050 Database migrations" = "engineering/decisions/0050-database-migrations.md" },
-        { "0046 Entitlements" = "engineering/decisions/0046-entitlements.md" },
-        { "0047 Sign-up, plans and billing" = "engineering/decisions/0047-sign-up-plans-and-billing.md" },
-        { "0048 Documents and templates" = "engineering/decisions/0048-documents-and-templates.md" },
+        { "0023 Email sending" = "project/engineering/decisions/0023-email-sending.md" },
+        { "0024 Product analytics" = "project/engineering/decisions/0024-product-analytics.md" },
+        { "0025 Observability" = "project/engineering/decisions/0025-observability.md" },
+        { "0027 File storage" = "project/engineering/decisions/0027-file-storage.md" },
+        { "0032 Events, webhooks and live updates" = "project/engineering/decisions/0032-events-webhooks-live-updates.md" },
+        { "0033 Feature flags" = "project/engineering/decisions/0033-feature-flags.md" },
+        { "0034 Background work" = "project/engineering/decisions/0034-background-work.md" },
+        { "0035 Retries and resilience" = "project/engineering/decisions/0035-retries-and-resilience.md" },
+        { "0037 Localisation" = "project/engineering/decisions/0037-localisation.md" },
+        { "0042 Accessibility" = "project/engineering/decisions/0042-accessibility.md" },
+        { "0043 Backups and recovery" = "project/engineering/decisions/0043-backups-and-recovery.md" },
+        { "0050 Database migrations" = "project/engineering/decisions/0050-database-migrations.md" },
+        { "0046 Entitlements" = "project/engineering/decisions/0046-entitlements.md" },
+        { "0047 Sign-up, plans and billing" = "project/engineering/decisions/0047-sign-up-plans-and-billing.md" },
+        { "0048 Documents and templates" = "project/engineering/decisions/0048-documents-and-templates.md" },
       ] },
       { "Process" = [
-        { "0011 Documentation first" = "engineering/decisions/0011-documentation-first.md" },
-        { "0012 Testing strategy" = "engineering/decisions/0012-testing.md" },
-        { "0013 Work in the open" = "engineering/decisions/0013-work-in-the-open.md" },
-        { "0014 Build journal" = "engineering/decisions/0014-build-journal.md" },
-        { "0028 Branching, CI and releases" = "engineering/decisions/0028-branching-ci-and-releases.md" },
-        { "0040 Backlog and issues" = "engineering/decisions/0040-backlog-and-issues.md" },
-        { "0041 Coding with AI" = "engineering/decisions/0041-coding-with-ai.md" },
+        { "0011 Documentation first" = "project/engineering/decisions/0011-documentation-first.md" },
+        { "0012 Testing strategy" = "project/engineering/decisions/0012-testing.md" },
+        { "0013 Work in the open" = "project/engineering/decisions/0013-work-in-the-open.md" },
+        { "0014 Build journal" = "project/engineering/decisions/0014-build-journal.md" },
+        { "0028 Branching, CI and releases" = "project/engineering/decisions/0028-branching-ci-and-releases.md" },
+        { "0040 Backlog and issues" = "project/engineering/decisions/0040-backlog-and-issues.md" },
+        { "0041 Coding with AI" = "project/engineering/decisions/0041-coding-with-ai.md" },
       ] },
     ] },
-    { "How we work" = "engineering/how-we-work.md" },
   ] },
   { "API reference" = [
     "api/index.md",
   ] },
-  { "Research" = [
-    "research/index.md",
-    { "Design partner proof of concept" = [
-      "research/design-partner-poc/index.md",
-      { "Enquiries" = "research/design-partner-poc/enquiries.md" },
-      { "Pricing" = "research/design-partner-poc/pricing.md" },
-      { "Quotes" = "research/design-partner-poc/quotes.md" },
-      { "Sales orders" = "research/design-partner-poc/sales-orders.md" },
-      { "Jobs and kanban" = "research/design-partner-poc/jobs-and-kanban.md" },
-      { "Proofs" = "research/design-partner-poc/proofs.md" },
-      { "Site surveys" = "research/design-partner-poc/site-surveys.md" },
-      { "Job folders" = "research/design-partner-poc/job-folders.md" },
-      { "Platform" = "research/design-partner-poc/platform.md" },
-    ] },
-  ] },
   { "Journal" = [
-    "journal/index.md",
-    { "2026-12-19" = "journal/2026-12-19.md" },
-    { "2026-10-12" = "journal/2026-10-12.md" },
-    { "2026-10-11" = "journal/2026-10-11.md" },
-    { "2026-10-10" = "journal/2026-10-10.md" },
+    "project/journal/index.md",
+    { "2026-12-19" = "project/journal/2026-12-19.md" },
+    { "2026-10-12" = "project/journal/2026-10-12.md" },
+    { "2026-10-11" = "project/journal/2026-10-11.md" },
+    { "2026-10-10" = "project/journal/2026-10-10.md" },
   ] },
 ]
 
@@ -182,8 +184,99 @@ icon = "fontawesome/brands/github"
 link = "https://github.com/signboard-works/signboard"
 
 # Templates are copied by hand into new documents; they are not pages of the site.
+# Old addresses from before the docs moved under project/ (2026-12-19), so earlier links keep working.
+[project.plugins.redirects.redirect_maps]
+"engineering/decisions/0001-record-architecture-decisions.md" = "project/engineering/decisions/0001-record-architecture-decisions.md"
+"engineering/decisions/0002-docs-as-code.md" = "project/engineering/decisions/0002-docs-as-code.md"
+"engineering/decisions/0003-licence.md" = "project/engineering/decisions/0003-licence.md"
+"engineering/decisions/0004-multi-tenant.md" = "project/engineering/decisions/0004-multi-tenant.md"
+"engineering/decisions/0005-accounting-as-plugin.md" = "project/engineering/decisions/0005-accounting-as-plugin.md"
+"engineering/decisions/0006-configuration-over-customisation.md" = "project/engineering/decisions/0006-configuration-over-customisation.md"
+"engineering/decisions/0007-backend-dotnet.md" = "project/engineering/decisions/0007-backend-dotnet.md"
+"engineering/decisions/0008-database-postgresql.md" = "project/engineering/decisions/0008-database-postgresql.md"
+"engineering/decisions/0009-frontend-react.md" = "project/engineering/decisions/0009-frontend-react.md"
+"engineering/decisions/0010-api-first.md" = "project/engineering/decisions/0010-api-first.md"
+"engineering/decisions/0011-documentation-first.md" = "project/engineering/decisions/0011-documentation-first.md"
+"engineering/decisions/0012-testing.md" = "project/engineering/decisions/0012-testing.md"
+"engineering/decisions/0013-work-in-the-open.md" = "project/engineering/decisions/0013-work-in-the-open.md"
+"engineering/decisions/0014-build-journal.md" = "project/engineering/decisions/0014-build-journal.md"
+"engineering/decisions/0015-separate-deployments-one-origin.md" = "project/engineering/decisions/0015-separate-deployments-one-origin.md"
+"engineering/decisions/0016-rql-queries.md" = "project/engineering/decisions/0016-rql-queries.md"
+"engineering/decisions/0017-object-ids.md" = "project/engineering/decisions/0017-object-ids.md"
+"engineering/decisions/0018-soft-delete.md" = "project/engineering/decisions/0018-soft-delete.md"
+"engineering/decisions/0019-audit-trail.md" = "project/engineering/decisions/0019-audit-trail.md"
+"engineering/decisions/0020-url-structure.md" = "project/engineering/decisions/0020-url-structure.md"
+"engineering/decisions/0021-authentication.md" = "project/engineering/decisions/0021-authentication.md"
+"engineering/decisions/0022-authorisation-and-roles.md" = "project/engineering/decisions/0022-authorisation-and-roles.md"
+"engineering/decisions/0023-email-sending.md" = "project/engineering/decisions/0023-email-sending.md"
+"engineering/decisions/0024-product-analytics.md" = "project/engineering/decisions/0024-product-analytics.md"
+"engineering/decisions/0025-observability.md" = "project/engineering/decisions/0025-observability.md"
+"engineering/decisions/0026-modular-monolith.md" = "project/engineering/decisions/0026-modular-monolith.md"
+"engineering/decisions/0027-file-storage.md" = "project/engineering/decisions/0027-file-storage.md"
+"engineering/decisions/0028-branching-ci-and-releases.md" = "project/engineering/decisions/0028-branching-ci-and-releases.md"
+"engineering/decisions/0029-api-errors-idempotency-versioning.md" = "project/engineering/decisions/0029-api-errors-idempotency-versioning.md"
+"engineering/decisions/0030-hosting-aws.md" = "project/engineering/decisions/0030-hosting-aws.md"
+"engineering/decisions/0031-concurrency.md" = "project/engineering/decisions/0031-concurrency.md"
+"engineering/decisions/0032-events-webhooks-live-updates.md" = "project/engineering/decisions/0032-events-webhooks-live-updates.md"
+"engineering/decisions/0033-feature-flags.md" = "project/engineering/decisions/0033-feature-flags.md"
+"engineering/decisions/0034-background-work.md" = "project/engineering/decisions/0034-background-work.md"
+"engineering/decisions/0035-retries-and-resilience.md" = "project/engineering/decisions/0035-retries-and-resilience.md"
+"engineering/decisions/0036-money-tax-and-time.md" = "project/engineering/decisions/0036-money-tax-and-time.md"
+"engineering/decisions/0037-localisation.md" = "project/engineering/decisions/0037-localisation.md"
+"engineering/decisions/0038-rate-limiting.md" = "project/engineering/decisions/0038-rate-limiting.md"
+"engineering/decisions/0039-security-baseline.md" = "project/engineering/decisions/0039-security-baseline.md"
+"engineering/decisions/0040-backlog-and-issues.md" = "project/engineering/decisions/0040-backlog-and-issues.md"
+"engineering/decisions/0041-coding-with-ai.md" = "project/engineering/decisions/0041-coding-with-ai.md"
+"engineering/decisions/0042-accessibility.md" = "project/engineering/decisions/0042-accessibility.md"
+"engineering/decisions/0043-backups-and-recovery.md" = "project/engineering/decisions/0043-backups-and-recovery.md"
+"engineering/decisions/0044-privacy-and-data-residency.md" = "project/engineering/decisions/0044-privacy-and-data-residency.md"
+"engineering/decisions/0045-search.md" = "project/engineering/decisions/0045-search.md"
+"engineering/decisions/0046-entitlements.md" = "project/engineering/decisions/0046-entitlements.md"
+"engineering/decisions/0047-sign-up-plans-and-billing.md" = "project/engineering/decisions/0047-sign-up-plans-and-billing.md"
+"engineering/decisions/0048-documents-and-templates.md" = "project/engineering/decisions/0048-documents-and-templates.md"
+"engineering/decisions/0049-scope-made-to-order-businesses.md" = "project/engineering/decisions/0049-scope-made-to-order-businesses.md"
+"engineering/decisions/0050-database-migrations.md" = "project/engineering/decisions/0050-database-migrations.md"
+"engineering/decisions/0051-data-export-and-leaving.md" = "project/engineering/decisions/0051-data-export-and-leaving.md"
+"engineering/decisions/index.md" = "project/engineering/decisions/index.md"
+"engineering/design/accounting-integration.md" = "project/engineering/design/accounting-integration.md"
+"engineering/design/architecture.md" = "project/engineering/architecture/index.md"
+"engineering/design/data-model.md" = "project/engineering/architecture/data-model.md"
+"engineering/design/deployment.md" = "project/engineering/architecture/deployment.md"
+"engineering/design/email-delivery.md" = "project/engineering/design/email-delivery.md"
+"engineering/design/front-end.md" = "project/engineering/architecture/front-end.md"
+"engineering/design/index.md" = "project/engineering/design/index.md"
+"engineering/design/pricing-engine.md" = "project/engineering/design/pricing-engine.md"
+"engineering/how-we-work.md" = "project/how-we-work/index.md"
+"engineering/index.md" = "project/engineering/index.md"
+"engineering/requirements/index.md" = "project/product/index.md"
+"engineering/requirements/open-questions.md" = "project/product/open-questions.md"
+"engineering/requirements/prd-customer-email.md" = "project/product/customer-email.md"
+"engineering/requirements/prd-invoices.md" = "project/product/invoices.md"
+"engineering/requirements/prd-jobs-kanban.md" = "project/product/jobs.md"
+"engineering/requirements/prd-migration.md" = "project/product/migration.md"
+"engineering/requirements/prd-quotes.md" = "project/product/quotes.md"
+"engineering/requirements/prd-sales-orders.md" = "project/product/sales-orders.md"
+"glossary.md" = "project/glossary.md"
+"journal/2026-10-10.md" = "project/journal/2026-10-10.md"
+"journal/2026-10-11.md" = "project/journal/2026-10-11.md"
+"journal/2026-10-12.md" = "project/journal/2026-10-12.md"
+"journal/2026-12-19.md" = "project/journal/2026-12-19.md"
+"journal/index.md" = "project/journal/index.md"
+"research/design-partner-poc/enquiries.md" = "project/research/design-partner-poc/enquiries.md"
+"research/design-partner-poc/index.md" = "project/research/design-partner-poc/index.md"
+"research/design-partner-poc/job-folders.md" = "project/research/design-partner-poc/job-folders.md"
+"research/design-partner-poc/jobs-and-kanban.md" = "project/research/design-partner-poc/jobs-and-kanban.md"
+"research/design-partner-poc/platform.md" = "project/research/design-partner-poc/platform.md"
+"research/design-partner-poc/pricing.md" = "project/research/design-partner-poc/pricing.md"
+"research/design-partner-poc/proofs.md" = "project/research/design-partner-poc/proofs.md"
+"research/design-partner-poc/quotes.md" = "project/research/design-partner-poc/quotes.md"
+"research/design-partner-poc/sales-orders.md" = "project/research/design-partner-poc/sales-orders.md"
+"research/design-partner-poc/site-surveys.md" = "project/research/design-partner-poc/site-surveys.md"
+"research/index.md" = "project/research/index.md"
+"vision.md" = "project/vision.md"
+
 [project.plugins.exclude]
-glob = ["engineering/templates/*"]
+glob = ["project/how-we-work/templates/*"]
 
 [project.markdown_extensions]
 admonition = {}

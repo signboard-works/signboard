@@ -95,7 +95,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   journal:
-    # ADR 0014: a pull request that changes anything outside docs/journal/ must also
+    # ADR 0014: a pull request that changes anything outside docs/project/journal/ must also
     # change something inside it. Trivial changes may skip this with the no-journal label.
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
@@ -114,13 +114,13 @@ jobs:
             exit 0
           fi
           changed=$(git diff --name-only "$BASE_SHA" HEAD)
-          if ! echo "$changed" | grep -qvE '^docs/journal/'; then
+          if ! echo "$changed" | grep -qvE '^docs/project/journal/'; then
             echo "Only journal files changed."
             exit 0
           fi
-          if echo "$changed" | grep -qE '^docs/journal/.+\.md$'; then
+          if echo "$changed" | grep -qE '^docs/project/journal/.+\.md$'; then
             echo "Journal updated."
             exit 0
           fi
-          echo "::error::This pull request changes the repository but not the build journal. Add or update docs/journal/YYYY-MM-DD.md (ADR 0014), or apply the no-journal label for a trivial change."
+          echo "::error::This pull request changes the repository but not the build journal. Add or update docs/project/journal/YYYY-MM-DD.md (ADR 0014), or apply the no-journal label for a trivial change."
           exit 1

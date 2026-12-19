@@ -8,11 +8,12 @@ Signboard is being **documented before it is built**. This site holds the produc
 
 | Tab | What it holds | For |
 |---|---|---|
-| **Overview** | This page, the [vision](vision.md) and the [glossary](glossary.md) of Signboard's terms and trade terms | Anyone who wants to know what Signboard is and why |
-| [**Engineering**](engineering/index.md) | Requirements (PRDs), design documents, architecture decisions (ADRs) and how we work | Contributors, and anyone asking "why did we do it this way?" |
+| **Overview** | This page, the [vision](project/vision.md), the [glossary](project/glossary.md) of Signboard's terms and trade terms, and [how we work](project/how-we-work/index.md) | Anyone who wants to know what Signboard is, why, and how it is being built |
+| [**Research**](project/research/index.md) | What we learn from outside Signboard, starting with the design partner shop's own proof of concept. Evidence, not decisions | Anyone shaping the requirements |
+| [**Product**](project/product/index.md) | The requirements (PRDs): what Signboard does | Anyone asking "what will Signboard do?" |
+| [**Engineering**](project/engineering/index.md) | Architecture, design documents and architecture decisions (ADRs) | Contributors, and anyone asking "why did we build it this way?" |
 | [**API reference**](api/index.md) | The public API's conventions, then one page per module | Integrators and front-end developers |
-| [**Research**](research/index.md) | What we learn from outside Signboard, starting with the design partner shop's own proof of concept. Evidence, not decisions | Anyone shaping the requirements |
-| [**Journal**](journal/index.md) | A dated record of how Signboard is being built with AI assistance, mistakes included | Anyone curious about the process |
+| [**Journal**](project/journal/index.md) | A dated record of how Signboard is being built with AI assistance, mistakes included | Anyone curious about the process |
 
 ## Document status
 
@@ -25,4 +26,4 @@ Every document carries a status in its header:
 
 ## Contributing to the docs
 
-Docs change through pull requests, exactly like code. Every page has an edit link to its source on GitHub, and templates for new documents are in [`docs/engineering/templates/`](https://github.com/signboard-works/signboard/tree/main/docs/engineering/templates).
+Docs change through pull requests, exactly like code. Every page has an edit link to its source on GitHub, and templates for new documents are in [`docs/project/how-we-work/templates/`](https://github.com/signboard-works/signboard/tree/main/docs/project/how-we-work/templates).
