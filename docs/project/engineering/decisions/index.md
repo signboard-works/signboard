@@ -55,5 +55,6 @@ Each significant decision gets one short, numbered record: the context, the deci
 | [0049](0049-scope-made-to-order-businesses.md) | Scope: built for sign and print, open to any made-to-order business | Accepted |
 | [0050](0050-database-migrations.md) | Database migrations | Accepted |
 | [0051](0051-data-export-and-leaving.md) | Data export and leaving | Accepted |
+| [0052](0052-from-research-to-backlog.md) | From research to backlog | Accepted |
 
 New records use the [ADR template](https://github.com/signboard-works/signboard/blob/main/docs/project/how-we-work/templates/adr-template.md).

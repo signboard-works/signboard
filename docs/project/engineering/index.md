@@ -4,7 +4,7 @@ How Signboard is built, and why. What it does is in [Product](../product/index.m
 
 | Section | What it holds |
 |---|---|
-| [Architecture](architecture/index.md) | The overall shape of the system: modules and deployables, the data model, the front end and deployment |
+| [Architecture](architecture/index.md) | The overall shape of the system: modules and deployables, the data model, the [foundations](architecture/foundations.md) stories depend on, the front end and deployment |
 | [Design](design/index.md) | Design documents: how each part works, including its data, API contract and tests |
 | [Decisions](decisions/index.md) | Architecture Decision Records (ADRs): one significant decision per record, with context and consequences |
 

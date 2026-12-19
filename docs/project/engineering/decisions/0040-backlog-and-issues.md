@@ -24,7 +24,7 @@ We will use **GitHub Issues**, with one **GitHub Project** board for the order a
 
 - **PRDs, design docs and ADRs say what to build and why.** They are the only place a requirement is written down.
 - **An issue is a unit of work that points to its spec**: the story IDs it delivers (such as `QUOT-012`), or the design doc or ADR it implements. An issue never copies acceptance criteria or design detail. If an issue needs more explanation than a few lines, the spec is missing something, and the spec is fixed.
-- Issues are created **when a phase starts**, not for the whole product in advance. Until then, the PRDs are the backlog.
+- Issues are created **as stories and designs are approved**, not for the whole product in advance: a design Task when a PRD's stories for a phase are approved, and Feature issues when their design is approved ([ADR 0052](0052-from-research-to-backlog.md#issues)). Until then, the PRDs are the backlog.
 - Bugs, chores and questions that belong to no story are issues in their own right.
 
 ### Issue types and labels
@@ -47,12 +47,13 @@ One project, [**Signboard**](https://github.com/orgs/signboard-works/projects/1)
 |---|---|
 | **Status** | Triage, Backlog, Ready, In progress, Done |
 | **Phase** | Design, then the delivery phases in the [vision](../../vision.md): 1 Foundations, 2 Quotes, 3 Production, 4 Billing, 5 Migration |
+| **Stage** | Research, Requirements, Design, Build: where the work is in the pipeline ([ADR 0052](0052-from-research-to-backlog.md#the-board)) |
 
 - **Order is priority.** Items in Backlog and Ready are kept in the order they will be done, top first. There is no separate priority field and no estimates.
 - **The maintainer sets the order.** Claude may create issues, link them to specs and pull requests, and move items through Triage, In progress and Done as work happens, but does not reorder the backlog or move work into Ready.
 - New issues arrive in **Triage**. The maintainer accepts them into Backlog, or closes them with a reason.
 - An item moves to **Done** when its pull request merges or the issue is closed.
-- Views: the board by status, a backlog table in priority order, and a view by phase.
+- Views: the board by status, a backlog table in priority order, a view by phase, and a Pipeline view by stage ([ADR 0052](0052-from-research-to-backlog.md#the-board)).
 
 ### Issues and pull requests
 
@@ -75,6 +76,6 @@ One project, [**Signboard**](https://github.com/orgs/signboard-works/projects/1)
 ## Consequences
 
 - The journal's "Next" sections give way to the board. Today's outstanding work, such as the ADRs still to write, moves to issues.
-- Each phase starts by creating its issues from the PRD's stories, in the order the maintainer chooses.
+- Issues are created as stories and designs are approved ([ADR 0052](0052-from-research-to-backlog.md#issues)), and the maintainer chooses their order.
 - Contributors can find work through `good first issue` and `help wanted` without asking.
 - If the project outgrows GitHub Projects, issues can be exported or synced to another tool. The specs do not move, because they were never in the tracker.

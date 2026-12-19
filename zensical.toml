@@ -64,6 +64,7 @@ nav = [
     { "Architecture" = [
       "project/engineering/architecture/index.md",
       { "Data model" = "project/engineering/architecture/data-model.md" },
+      { "Foundations" = "project/engineering/architecture/foundations.md" },
       { "Front end" = "project/engineering/architecture/front-end.md" },
       { "Deployment" = "project/engineering/architecture/deployment.md" },
     ] },
@@ -137,6 +138,7 @@ nav = [
         { "0028 Branching, CI and releases" = "project/engineering/decisions/0028-branching-ci-and-releases.md" },
         { "0040 Backlog and issues" = "project/engineering/decisions/0040-backlog-and-issues.md" },
         { "0041 Coding with AI" = "project/engineering/decisions/0041-coding-with-ai.md" },
+        { "0052 From research to backlog" = "project/engineering/decisions/0052-from-research-to-backlog.md" },
       ] },
     ] },
   ] },

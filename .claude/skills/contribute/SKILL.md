@@ -35,9 +35,22 @@ Guide one change through Signboard's process, from picking up an issue to a merg
 
 ### 3. Check the docs come first
 
-- **Code** needs an approved PRD story and design doc ([ADR 0011](../../../docs/project/engineering/decisions/0011-documentation-first.md)). If either is missing or still a draft, stop and say so. Offer to write or update the document instead.
+- **Code** needs an approved PRD story and design doc ([ADR 0011](../../../docs/project/engineering/decisions/0011-documentation-first.md)); a technical foundation needs an approved design doc with numbered requirements instead. If what it needs is missing or still a draft, stop and say so. Offer to write or update the document instead.
 - **Ambiguity** in a story is a question for the maintainer or the design partner shop ([open questions](../../../docs/project/product/open-questions.md)), never something to decide silently in code.
 - If the change proves a document wrong, fix the document in the same pull request.
+
+**Turning research into stories** ([ADR 0052](../../../docs/project/engineering/decisions/0052-from-research-to-backlog.md#from-research-to-stories)):
+
+1. Sort each finding: a question for the business (open questions), a choice for the maintainer (a `decision` issue), or something Signboard should do (a Proposed story).
+2. Write each story in its area's PRD with the next free ID, its Source and its Depends on, using the PRD template.
+3. Add what the research raised to the research page's "Raised by this page" list, and add each story to the Stories waiting count of every foundation it depends on.
+4. Moving stories to Approved is the maintainer's decision: open that as its own pull request and wait for their review.
+
+**Turning an approved design into issues** ([ADR 0052](../../../docs/project/engineering/decisions/0052-from-research-to-backlog.md#issues)):
+
+1. Open one Feature issue per story, or per small group of stories that ship together, as sub-issues of the design's Task issue, with Stage Build and status Backlog.
+2. Add blocked-by links to the Feature issues of everything in each story's Depends on.
+3. Never move them to Ready or reorder them.
 
 ### 4. Make the change
 
@@ -80,7 +93,7 @@ Update today's entry in `docs/project/journal/` ([ADR 0014](../../../docs/projec
 
 ### 10. Merge and finish
 
-- Merge only as [ADR 0041](../../../docs/project/engineering/decisions/0041-coding-with-ai.md#what-agents-may-and-may-not-do) allows: squash merge, and only with the maintainer's approval or standing permission.
+- Merge only as [ADR 0041](../../../docs/project/engineering/decisions/0041-coding-with-ai.md#what-agents-may-and-may-not-do) allows: squash merge, and only with the maintainer's approval or standing permission. A pull request that approves stories or a design document always waits for the maintainer's approval ([ADR 0052](../../../docs/project/engineering/decisions/0052-from-research-to-backlog.md#the-approval-gate)).
 - After merging, update `main` and prune the branch. The issue closes through `Fixes #N` and moves to Done on its own; check that it did.
 - For documentation, check the published page once the deploy finishes.
 
