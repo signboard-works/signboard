@@ -26,12 +26,12 @@ reviews:
         - Diagrams in Mermaid; code examples use curly braces even for single-line blocks.
         - Facts that change (licences, prices, service limits, library status) should cite a source.
         - Links between documents should resolve; flag a decision restated in a document instead of linked to its ADR.
-    - path: "docs/engineering/decisions/**"
+    - path: "docs/project/engineering/decisions/**"
       instructions: |
         Each ADR records one decision, with a status header, Context, Decision, Options considered (the chosen option marked) and Consequences.
         Check that it does not contradict another accepted ADR without saying so and updating it, and that related ADRs link to it.
         Accepted ADRs may be edited in place during initial design (ADR 0001).
-    - path: "docs/journal/**"
+    - path: "docs/project/journal/**"
       instructions: |
         Every journal entry records what the AI got wrong or was overruled on (ADR 0014). Flag an entry that claims nothing went wrong when the pull request suggests otherwise.
     - path: ".github/workflows/**"
